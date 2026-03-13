@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nicomedia Surları</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1566073771259-6a8506099945") center/cover;
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+color:white;
+font-size:40px;
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:5px;
+margin:10px;
+background:#e63946;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+}
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+}
+
+.form-box input,
+.form-box select{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:10px;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Nicomedia Surları</h1>
+<p>Otel • Restoran • Organizasyon</p>
+</header>
+
+<div class="hero">
+
+<div>Nicomedia Surları</div>
+
+<button onclick="openHotel()">Otel Rezervasyonu</button>
+<button onclick="openRestaurant()">Restoran Rezervasyonu</button>
+
+</div>
+
+<div class="container">
+
+<h2>Hakkımızda</h2>
+
+<p>
+İzmit'te bulunan Nicomedia Surları otel, restoran ve düğün organizasyonları için
+modern bir mekandır. Konforlu konaklama ve kaliteli yemek hizmeti sunar.
+</p>
+
+</div>
+
+<!-- OTEL POPUP -->
+
+<div class="popup" id="hotelPopup">
+
+<div class="form-box">
+
+<span class="close" onclick="closeHotel()">✖</span>
+
+<h3>Otel Rezervasyonu</h3>
+
+<label>Kaç Kişi</label>
+<input type="number">
+
+<label>Kaç Çocuk</label>
+<input type="number">
+
+<label>Giriş Tarihi</label>
+<input type="date">
+
+<label>Çıkış Tarihi</label>
+<input type="date">
+
+<label>Doğum Tarihi</label>
+<input type="date">
+
+<button>Rezervasyon Gönder</button>
+
+</div>
+
+</div>
+
+<!-- RESTORAN POPUP -->
+
+<div class="popup" id="restaurantPopup">
+
+<div class="form-box">
+
+<span class="close" onclick="closeRestaurant()">✖</span>
+
+<h3>Restoran Rezervasyonu</h3>
+
+<label>Kaç Kişi</label>
+<input type="number">
+
+<label>Menü Seçimi</label>
+<select>
+
+<option>İftar Menüsü</option>
+<option>Kahvaltı</option>
+<option>Akşam Yemeği</option>
+
+</select>
+
+<label>Tarih</label>
+<input type="date">
+
+<button>Rezervasyon Gönder</button>
+
+</div>
+
+</div>
+
+<script>
+
+function openHotel(){
+document.getElementById("hotelPopup").style.display="flex";
+}
+
+function closeHotel(){
+document.getElementById("hotelPopup").style.display="none";
+}
+
+function openRestaurant(){
+document.getElementById("restaurantPopup").style.display="flex";
+}
+
+function closeRestaurant(){
+document.getElementById("restaurantPopup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
